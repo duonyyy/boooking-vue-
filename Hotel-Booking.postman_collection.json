@@ -1,0 +1,987 @@
+{
+	"info": {
+		"_postman_id": "5daac80b-b305-465f-95cf-57294110f773",
+		"name": "Hotel-Booking",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30790171"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Duong2\",\n  \"lastName\": \"Duong2\",\n  \"email\": \"duong2@gmail.com\",\n  \"phoneNumber\": \"1234567890\",\n  \"password\": \"123123123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/auth/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"duong1@gmail.com\",\r\n  \"password\": \"123123123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "all user",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"duong2@gmail.com\",\r\n  \"password\": \"123123123\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update user",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/update",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "account user",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/account",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"account"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "myBookingUser",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/bookings",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"bookings"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete user",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzJAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQzNDA5LCJleHAiOjE3NTI0OTg2MDl9.NPaRKh0VCL2nDb3cA6R1ejr1tRu4CEJEwSMElH06CCI",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"duong2@gmail.com\",\r\n  \"password\": \"123123123\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/delete",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"delete"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Room",
+			"item": [
+				{
+					"name": "add room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUxMDg3OTAxLCJleHAiOjE3NTI2NDMxMDF9.rh8E9xP2hN22ra8-j6dLp3Pp85d4k1HnT58_CZ6QLm4",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "roomNumber",
+									"value": "101",
+									"type": "text"
+								},
+								{
+									"key": "type",
+									"value": "SINGLE",
+									"type": "text"
+								},
+								{
+									"key": "pricePerNight",
+									"value": "100",
+									"type": "text"
+								},
+								{
+									"key": "capacity",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "a nice singke room very good",
+									"type": "text"
+								},
+								{
+									"key": "imageFile",
+									"type": "file",
+									"src": "/C:/Users/Admin/Pictures/Screenshots/tải xuống.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/add",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"add"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all room",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUxMDg3OTAxLCJleHAiOjE3NTI2NDMxMDF9.rh8E9xP2hN22ra8-j6dLp3Pp85d4k1HnT58_CZ6QLm4\"",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/update?description=a nice singke room very good&id=1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"update"
+							],
+							"query": [
+								{
+									"key": "description",
+									"value": "a nice singke room very good"
+								},
+								{
+									"key": "id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "room by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/available?checkInDate=2025-07-07&checkOutDate=2025-08-08",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"available"
+							],
+							"query": [
+								{
+									"key": "checkInDate",
+									"value": "2025-07-07"
+								},
+								{
+									"key": "checkOutDate",
+									"value": "2025-08-08"
+								},
+								{
+									"key": "roomType",
+									"value": "SINGLE",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "types room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/types",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"types"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "search rooms",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/search?input=good",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"search"
+							],
+							"query": [
+								{
+									"key": "input",
+									"value": "good"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzJAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQzNDA5LCJleHAiOjE3NTI0OTg2MDl9.NPaRKh0VCL2nDb3cA6R1ejr1tRu4CEJEwSMElH06CCI",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"duong2@gmail.com\",\r\n  \"password\": \"123123123\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/delete/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"delete",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Booking",
+			"item": [
+				{
+					"name": "all booking",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUxMDg3OTAxLCJleHAiOjE3NTI2NDMxMDF9.rh8E9xP2hN22ra8-j6dLp3Pp85d4k1HnT58_CZ6QLm4",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "roomNumber",
+									"value": "101",
+									"type": "text"
+								},
+								{
+									"key": "type",
+									"value": "SINGLE",
+									"type": "text"
+								},
+								{
+									"key": "pricePerNight",
+									"value": "100",
+									"type": "text"
+								},
+								{
+									"key": "capacity",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "a nice singke room very good",
+									"type": "text"
+								},
+								{
+									"key": "imageFile",
+									"type": "file",
+									"src": "/C:/Users/Admin/Pictures/Screenshots/tải xuống.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/bookings/all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"bookings",
+								"all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUxNzI2MzAyLCJleHAiOjE3NTMyODE1MDJ9.ss_41T-iy-vwtAiVLcpCtYuGhmVeJQIq_qC3yJuVcCQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"roomId\":\"1\",\r\n    \"checkInDate\":\"2025-07-07\",\r\n    \"checkOutDate\":\"2025-07-08\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/bookings",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"bookings"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update room",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/bookings/Gjr6HNc5DI",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"bookings",
+								"Gjr6HNc5DI"
+							],
+							"query": [
+								{
+									"key": "reference",
+									"value": "Gjr6HNc5DI",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "room by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"ADMIN\"\r\n \r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/available?checkInDate=2025-07-07&checkOutDate=2025-08-08",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"available"
+							],
+							"query": [
+								{
+									"key": "checkInDate",
+									"value": "2025-07-07"
+								},
+								{
+									"key": "checkOutDate",
+									"value": "2025-08-08"
+								},
+								{
+									"key": "roomType",
+									"value": "SINGLE",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "types room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/types",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"types"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "search rooms",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzFAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQyODczLCJleHAiOjE3NTI0OTgwNzN9.h-f5Se2TQ1Azwu7_haoQaop_0PNUaeqxysmBGy6TsgQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9090/api/rooms/search?input=good",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"rooms",
+								"search"
+							],
+							"query": [
+								{
+									"key": "input",
+									"value": "good"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete room",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdW9uZzJAZ21haWwuY29tIiwiaWF0IjoxNzUwOTQzNDA5LCJleHAiOjE3NTI0OTg2MDl9.NPaRKh0VCL2nDb3cA6R1ejr1tRu4CEJEwSMElH06CCI",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"duong2@gmail.com\",\r\n  \"password\": \"123123123\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:9090/api/users/delete/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9090",
+							"path": [
+								"api",
+								"users",
+								"delete",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
